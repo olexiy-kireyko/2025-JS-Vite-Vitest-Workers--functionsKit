@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FunctionsKit</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+    <link rel="icon" type="image/x-icon" href="./src/assets/favicon.svg" />
+  </head>
+  <body>
+    <header>
+      <img src="./src/assets/cat.jpg" alt="cat" width="140" />
+      <h1>FunctionsKit</h1>
+    </header>
+    <section>
+      <h3>Prime Numbers</h3>
+      <p>Evaluates prime numbers in range [0, your_number].</p>
+      <p>
+        Prime numbers are those numbers that have only two factors, i.e., 1 and
+        the number itself. For example, 2, 3, 7, 11, and so on are prime
+        numbers.
+      </p>
+      <p>Enter an integer positive number bigger than 1 in the input field.</p>
+      <form
+        id="prime-numbers-form"
+        class="form"
+        action=""
+        enctype="text/plain"
+        novalidate
+      >
+        <label
+          for="number"
+          id="prime-number-label"
+          class="label error-prime-number"
+          >Your Number <span>*</span></label
+        >
+        <div>
+          <input name="number" id="prime-number" type="number" />
+          <button class="button" type="submit">OBTAIN RESULT</button>
+          <button class="button" type="button" id="prime-number-clear">
+            CLEAR RESULT
+          </button>
+        </div>
+      </form>
+      <div class="prime-number-result-box">
+        <h4>Result:</h4>
+
+        <p id="prime-number-result-text"></p>
+        <img
+          src="./src/assets/spin.svg"
+          alt="spinner"
+          id="prime-number-result-spinner"
+          class="spinner hidden"
+        />
+      </div>
+    </section>
+
+    <section>
+      <h3>Word Frequency</h3>
+      <p>Evaluates frequency of each word in your text fragment.</p>
+
+      <p>Paste your text fragment in the input field.</p>
+      <form
+        id="word-frequency-form"
+        class="form"
+        action=""
+        enctype="text/plain"
+        novalidate
+      >
+        <label for="text" id="text-label" class="label error-text"
+          >Your Text <span>*</span></label
+        >
+        <div>
+          <textarea name="text" id="text"></textarea>
+          <button class="button" type="submit">OBTAIN RESULT</button>
+          <button class="button" type="button" id="text-clear">
+            CLEAR RESULT
+          </button>
+        </div>
+      </form>
+      <div class="word-frequency-result-box">
+        <h4>Result:</h4>
+
+        <p id="word-frequency-result-text"></p>
+        <img
+          src="./src/assets/spin.svg"
+          alt="spinner"
+          id="word-frequency-result-spinner"
+          class="spinner hidden"
+        />
+      </div>
+    </section>
+    <script type="module" src="./src/js/primeNumbers.js"></script>
+    <script type="module" src="./src/js/wordFrequency.js"></script>
+  </body>
+</html>
