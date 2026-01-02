@@ -1,0 +1,1 @@
+(function(){"use strict";function r(s){const t={},n=s.toLowerCase().match(/\b\w+\b/g);for(const o of n)t[o]=(t[o]||0)+1;const e=[];for(let o of Object.keys(t))e.push(`"${o}": ${t[o]}; `);return e}onmessage=s=>{if(!s.data)return;const t=r(s.data);postMessage(t)}})();

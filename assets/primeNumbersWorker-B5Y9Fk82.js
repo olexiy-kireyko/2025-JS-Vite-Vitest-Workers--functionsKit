@@ -1,0 +1,1 @@
+(function(){"use strict";function s(e){const t=[];for(let r=2;r<e;r++)i(r)&&t.push(r);return t}function i(e){if(e<2)return!1;for(let t=2;t*t<=e;t++)if(e%t===0)return!1;return!0}onmessage=e=>{if(!e.data)return;const t=s(e.data);postMessage(t)}})();
