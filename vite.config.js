@@ -5,4 +5,5 @@ export default defineConfig({
     environment: "node",
     reporter: "verbose",
   },
+  base: "/2025-JS-Vite-Vitest-Workers--functionsKit/",
 });
