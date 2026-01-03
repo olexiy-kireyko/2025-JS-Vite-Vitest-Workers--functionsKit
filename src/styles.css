@@ -43,6 +43,7 @@ header {
   background-color: white;
   padding: 0 0 12px 24px;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   box-shadow: 0 8px 4px -4px rgba(0, 0, 0, 0.2);
 }
@@ -64,6 +65,7 @@ section {
   border: none;
   padding: 12px 32px;
   width: 200px;
+  height: 40px;
 
   &:hover {
     background-color: rgb(83, 14, 83);
@@ -95,6 +97,19 @@ section {
   textarea {
     overflow: hidden;
     height: 200px;
+  }
+
+  div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}
+
+@media screen and (max-width: 320px) {
+  .form input,
+  .form textarea {
+    width: 260px;
   }
 }
 
